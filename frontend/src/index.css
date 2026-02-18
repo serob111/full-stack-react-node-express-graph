@@ -1,0 +1,14 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: "Roboto", "Helvetica", "Arial", sans-serif;
+  background-color: #ffffff;
+  color: #111111;
+}
+
+a {
+  color: inherit;
+}
